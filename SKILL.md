@@ -5,7 +5,7 @@ description: "将 Screen Studio 工程或普通视频及其配套字幕整理为
 
 # oil-video-article
 
-把一期视频变成一篇 oil 口吻的公众号文章。支持两种输入：
+把一期视频变成一篇 DJ 口吻的公众号文章。支持两种输入：
 
 - **Screen Studio 工程**：配图从**没有头像的纯屏幕录制轨道**（文件名含 `display`）里截取，而不是从带头像的导出成片里截图。不同 Screen Studio 版本可能使用 `channel-1-display` 或 `channel-2-display`，不要写死通道编号。
 - **普通视频文件**（mp4/mov）：没有独立屏幕轨道，配图直接从视频本身截取，画面带摄像头头像或包装是正常的，选帧时优先挑屏幕内容占主体的时刻。
